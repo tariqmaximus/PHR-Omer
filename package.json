@@ -3,8 +3,8 @@
   "version": "1.0.250528.1",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve --ssl true",
-    "build": "node --max-old-space-size=8144 ./node_modules/@angular/cli/bin/ng build --configuration=production",
+    "start": "node init && ng serve --ssl true",
+    "build": "node init && node --max-old-space-size=8144 ./node_modules/@angular/cli/bin/ng build --configuration=production",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"
